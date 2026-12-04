@@ -95,8 +95,9 @@ button{font-family:inherit;}
 
 .hero-buddy{position:relative; align-self:stretch; min-height:470px;}
 .buddy-slot{position:absolute; inset:40px 0 12px 0;}
-.buddy-fallback{position:absolute; left:50%; bottom:20px; height:88%; transform:translateX(-50%); border-radius:28px; background:#fff; box-shadow:var(--shadow-lg);}
+.buddy-fallback{display:none; position:absolute; left:50%; bottom:20px; height:88%; transform:translateX(-50%); border-radius:28px; background:#fff; box-shadow:var(--shadow-lg);}
 .buddy-slot .buddy-bubble{top:16px;}
+.buddy-slot.no-3d .buddy-fallback{display:block;}
 .buddy-hint{position:absolute; right:6%; top:44%; z-index:2; font:800 13px 'Outfit',sans-serif; letter-spacing:.04em; background:var(--green-500); color:#fff; padding:8px 12px; border-radius:12px; box-shadow:0 4px 0 var(--green-700); transform:rotate(6deg); animation:hintBob 2.4s ease-in-out infinite; pointer-events:none;}
 .buddy-hint::before{content:""; position:absolute; left:-6px; top:50%; width:12px; height:12px; background:var(--green-500); transform:translateY(-50%) rotate(45deg); border-radius:2px;}
 @keyframes hintBob{0%,100%{transform:rotate(6deg) translateY(0);} 50%{transform:rotate(6deg) translateY(-6px);}}
