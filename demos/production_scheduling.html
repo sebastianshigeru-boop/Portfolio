@@ -9,10 +9,10 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
 <style>
 :root{
-  --surface-0:#f7f6fb; --surface-1:#f3f2f8; --surface-2:#ffffff;
+  --surface-0:#f4f8ff; --surface-1:#eef3fc; --surface-2:#ffffff;
   --border:rgba(20,16,40,.10); --border-strong:rgba(20,16,40,.20);
   --text-primary:#18162a; --text-secondary:#5b5870; --text-muted:#8e8ba3;
-  --bg-pro:#efeaff; --text-pro:#6d3fe0; --border-pro:#c9b8fb;
+  --bg-pro:#e6efff; --text-pro:#1d4ed8; --border-pro:#b6ccfb;
   --bg-success:#e6f6ec; --text-success:#1f7a44;
   --bg-warning:#fdf3dc; --text-warning:#8a5a07;
   --bg-danger:#fdecec; --text-danger:#b42323;
@@ -23,7 +23,7 @@
     --surface-0:#121118; --surface-1:#1c1a25; --surface-2:#22202c;
     --border:rgba(255,255,255,.10); --border-strong:rgba(255,255,255,.20);
     --text-primary:#f1effa; --text-secondary:#b3afc6; --text-muted:#817d96;
-    --bg-pro:#2e2550; --text-pro:#c7b6ff; --border-pro:#5b47a8;
+    --bg-pro:#1e2d55; --text-pro:#a9c4ff; --border-pro:#3b5bb0;
     --bg-success:#173524; --text-success:#8fdcaa;
     --bg-warning:#3a2c0e; --text-warning:#f2c66a;
     --bg-danger:#3d1717; --text-danger:#f4a3a3;
@@ -33,7 +33,7 @@
   --surface-0:#121118; --surface-1:#1c1a25; --surface-2:#22202c;
   --border:rgba(255,255,255,.10); --border-strong:rgba(255,255,255,.20);
   --text-primary:#f1effa; --text-secondary:#b3afc6; --text-muted:#817d96;
-  --bg-pro:#2e2550; --text-pro:#c7b6ff; --border-pro:#5b47a8;
+  --bg-pro:#1e2d55; --text-pro:#a9c4ff; --border-pro:#3b5bb0;
   --bg-success:#173524; --text-success:#8fdcaa;
   --bg-warning:#3a2c0e; --text-warning:#f2c66a;
   --bg-danger:#3d1717; --text-danger:#f4a3a3;
@@ -47,8 +47,8 @@ button{font:inherit;font-size:13px;color:var(--text-primary);background:var(--su
 button:hover{background:var(--surface-1)}
 button:active{transform:scale(.98)}
 button:focus-visible,input:focus-visible{outline:2px solid var(--text-pro);outline-offset:2px}
-input[type=range]{accent-color:#8b5cf6}
-input[type=checkbox]{accent-color:#8b5cf6;width:16px;height:16px}
+input[type=range]{accent-color:#2563eb}
+input[type=checkbox]{accent-color:#2563eb;width:16px;height:16px}
 @media (prefers-reduced-motion: reduce){*{transition:none!important;animation:none!important}}
 @media (max-width:560px){.stack{grid-template-columns:1fr!important}.hide-sm{display:none!important}}
 </style>
@@ -88,7 +88,7 @@ input[type=checkbox]{accent-color:#8b5cf6;width:16px;height:16px}
 </div>
 <div id="g"></div>
 <div style="display:flex;gap:16px;margin-top:10px;font-size:12px;color:var(--text-secondary);flex-wrap:wrap">
-<span><i class="sw" style="background:#b8a4f7"></i>Inspection</span>
+<span><i class="sw" style="background:#93b4f7"></i>Inspection</span>
 <span><i class="sw" style="background:#5dcaa5"></i>OQA</span>
 <span><i class="sw" style="border:1.5px solid #e24b4a"></i>Late vs target</span>
 <span><i class="sw" style="width:2px;background:var(--text-muted)"></i>Customer target</span>
@@ -108,7 +108,7 @@ O.forEach(o=>{const s=cum/C;cum+=o.f;const e=cum/C;const end=Math.ceil(e-1e-9);c
 const L=Math.min(s/N*100,100),W=Math.max(Math.min(e/N*100,100)-L,0);
 let cells='';for(let i=0;i<N;i++)cells+='<div style="position:absolute;top:0;bottom:0;left:'+(i*10)+'%;border-left:0.5px solid var(--border)"></div>';
 h+='<div class="gr"><div><div style="font-weight:500">'+o.po+'</div><div style="font-size:11px;color:var(--text-secondary)">'+o.d+'</div></div><div class="ln">'+cells+
-'<div style="position:absolute;top:9px;height:20px;left:'+L+'%;width:'+W+'%;display:flex;border-radius:4px;overflow:hidden;transition:all .35s;'+(late?'outline:1.5px solid #e24b4a;':'')+'"><div style="flex:4;background:#b8a4f7"></div><div style="flex:1;background:#5dcaa5"></div></div>'+
+'<div style="position:absolute;top:9px;height:20px;left:'+L+'%;width:'+W+'%;display:flex;border-radius:4px;overflow:hidden;transition:all .35s;'+(late?'outline:1.5px solid #e24b4a;':'')+'"><div style="flex:4;background:#93b4f7"></div><div style="flex:1;background:#5dcaa5"></div></div>'+
 '<div style="position:absolute;top:4px;bottom:4px;left:calc('+(o.t*10)+'% - 1px);width:2px;background:var(--text-muted)"></div></div></div>';});
 $('g').innerHTML=h;
 $('k1').textContent=ok+'/7';$('k1').style.color=ok<7?'var(--text-danger)':'var(--text-success)';
