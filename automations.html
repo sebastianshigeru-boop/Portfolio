@@ -10,6 +10,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/playful.css">
+<noscript><style>.buddy-fallback{display:block !important;}</style></noscript>
 <style>
   .tool-card{background:#fff; border-radius:var(--r-lg); box-shadow:var(--shadow); padding:30px;}
   .tool-head{display:flex; justify-content:space-between; align-items:flex-start; gap:20px; flex-wrap:wrap; margin-bottom:20px;}
@@ -365,9 +366,13 @@
     }
   });
 </script>
+<script>
+  // show the static image only if the 3D character can't load
+  setTimeout(function () { if (!window.buddy) document.getElementById('buddySlot').classList.add('no-3d'); }, 6000);
+</script>
 <script type="module">
   import { initBuddy } from './assets/js/buddy.js';
-  initBuddy({ slot: '#buddySlot', greeting: 'Hi! These are my tools. Try the demos!' });
+  if (!initBuddy({ slot: '#buddySlot', greeting: 'Hi! These are my tools. Try the demos!' })) document.getElementById('buddySlot').classList.add('no-3d');
 </script>
 </body>
 </html>
