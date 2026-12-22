@@ -168,6 +168,15 @@
     background:var(--neon-tint); padding:4px 10px; border-radius:100px; margin-bottom:10px;
   }
 
+  /* ---------- MIXES PANEL ---------- */
+  .mix-list{display:grid; gap:18px;}
+  .mix-card{background:var(--surface); border:1px solid #23271F; border-radius:var(--radius-lg); padding:22px;}
+  .mix-head{display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; margin-bottom:16px;}
+  .mix-head h3{font-size:20px; font-weight:700; color:#fff;}
+  .mix-link{font-size:13px; font-weight:600; color:var(--neon);}
+  .mix-link:hover{text-decoration:underline;}
+  .mix-card iframe{display:block; width:100%; height:166px; border:0; border-radius:12px; background:#0F1210;}
+
   /* ---------- SERVICES PANEL ---------- */
   .service-grid{display:grid; grid-template-columns:repeat(auto-fit, minmax(220px,1fr)); gap:18px;}
   .service-card{
@@ -244,6 +253,7 @@
   <div class="nav-hint">Tap a section to explore ↓</div>
   <div class="tool-nav" id="toolNav">
     <button class="tool-btn active" data-panel="home">Home<span class="chev">›</span></button>
+    <button class="tool-btn" data-panel="mixes">Mixes<span class="chev">›</span></button>
     <button class="tool-btn" data-panel="events">Events I've Played<span class="chev">›</span></button>
     <button class="tool-btn" data-panel="services">Services &amp; Equipment<span class="chev">›</span></button>
   </div>
@@ -321,6 +331,26 @@
         <div class="form-field"><label>Message</label><textarea placeholder="Tell me about your event, guest count, venue..."></textarea></div>
       </div>
       <button class="form-submit">Send request</button>
+    </div>
+  </div>
+
+  <!-- ================= MIXES ================= -->
+  <div class="panel" id="panel-mixes">
+    <div class="mix-list">
+      <div class="mix-card">
+        <div class="mix-head">
+          <h3>Reggaeton Mix 2026</h3>
+          <a class="mix-link" href="https://soundcloud.com/dj_zech/mix-reggaeton-2026" target="_blank" rel="noopener">Open in SoundCloud ↗</a>
+        </div>
+        <iframe title="Reggaeton Mix 2026 by DJ Zech on SoundCloud" loading="lazy" allow="autoplay; encrypted-media" src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fsoundcloud.com%2Fdj_zech%2Fmix-reggaeton-2026&amp;color=%231fa34a&amp;auto_play=false&amp;hide_related=true&amp;show_comments=false&amp;show_reposts=false&amp;show_teaser=false"></iframe>
+      </div>
+      <div class="mix-card">
+        <div class="mix-head">
+          <h3>Pachanga Mix</h3>
+          <a class="mix-link" href="https://soundcloud.com/dj_zech/mix-pachanga" target="_blank" rel="noopener">Open in SoundCloud ↗</a>
+        </div>
+        <iframe title="Pachanga Mix by DJ Zech on SoundCloud" loading="lazy" allow="autoplay; encrypted-media" src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fsoundcloud.com%2Fdj_zech%2Fmix-pachanga&amp;color=%231fa34a&amp;auto_play=false&amp;hide_related=true&amp;show_comments=false&amp;show_reposts=false&amp;show_teaser=false"></iframe>
+      </div>
     </div>
   </div>
 
